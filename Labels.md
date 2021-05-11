@@ -1,5 +1,5 @@
 Person - person anywhere in the image
-![Human Labelled](Data_Labelling/Screenshot 2021-05-11 at 11.55.38 AM.png)
+![Human Labelled](https://github.com/WhizzPod-Capstone-S08/Data_Labelling/blob/main/Screenshot%202021-05-11%20at%2011.55.38%20AM.png)
 
 
 
