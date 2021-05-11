@@ -13,3 +13,4 @@ Small Roads - small roads that do not include pedestrian crossing or zebra cross
 
 
 Bus Stop - Whole bus stop without bus
+![Labelling Bus Stop](https://github.com/WhizzPod-Capstone-S08/Data_Labelling/blob/main/Screenshot%202021-05-11%20at%2012.12.19%20PM.png)
