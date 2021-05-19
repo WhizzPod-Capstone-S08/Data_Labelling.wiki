@@ -13,11 +13,11 @@ Train
 
 11-May-2019-18-31-31 - 203 - Melissa (Done)
 
-11-May-2019-18-33-31 - 38 - Melissa
+11-May-2019-18-33-31 - 38 - Melissa(DONE)
 
-11-May-2019-21-33-54 - 6 - Melissa
+11-May-2019-21-33-54 - 6 - Melissa(DONE)
 
-18-Apr-2019-19-18 - 4 - Melissa
+18-Apr-2019-19-18 - 4 - Melissa(DONE)
 
 18-Apr-2019-19-19 - 101 - Melissa
 
