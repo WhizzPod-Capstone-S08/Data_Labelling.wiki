@@ -7,11 +7,11 @@ Data_link: refer to the tele group
 
 Train
 
-11-May-2019-17-55-40 - 303 - Melissa
+11-May-2019-17-55-40 - 303 - Melissa (Done)
 
 11-May-2019-18-29-31 - 682 - Shahmi
 
-11-May-2019-18-31-31 - 203 - Melissa
+11-May-2019-18-31-31 - 203 - Melissa (Done)
 
 11-May-2019-18-33-31 - 38 - Melissa
 
@@ -37,23 +37,23 @@ Train
 
 22-Apr-2019-18-32 - 123 - Jazreel
 
-22-Apr-2019-18-34 - 210 - Ryan
+22-Apr-2019-18-34 - 210 - Ryan (Done)
 
-22-Apr-2019-18-36 - 291 - Ryan
+22-Apr-2019-18-36 - 291 - Ryan(Done)
 
-22-Apr-2019-19-11 - 232 - Ryan
+22-Apr-2019-19-11 - 232 - Ryan(Done)
 
-22-Apr-2019-19-15 - 57 - Anish
+22-Apr-2019-19-15 - 57 - Anish(Done)
 
-22-Apr-2019-19-17 - 155 - Anish
+22-Apr-2019-19-17 - 155 - Anish(Done)
 
-22-Apr-2019-19-42 - 64 - Anish
+22-Apr-2019-19-42 - 64 - Anish(Done)
 
-22-Apr-2019-19-46 - 118 - Anish
+22-Apr-2019-19-46 - 118 - Anish(Done)
 
-22-Apr-2019-19-48 - 143 - Anish
+22-Apr-2019-19-48 - 143 - Anish(Done)
 
-22-Apr-2019-19-52 - 137 - Anish
+22-Apr-2019-19-52 - 137 - Anish(Done)
 
 22-Apr-2019-19-54 - 75 - Iman
 
@@ -77,7 +77,7 @@ Train
 
 23-Apr-2019-13-26 - 157 - Iman
 
-Validation - Gabriel
+Validation - Gabriel(ALL DONE)
 23-Apr-2019-13-33 - 79
 
 29-Apr-2019-11-40 - 79
