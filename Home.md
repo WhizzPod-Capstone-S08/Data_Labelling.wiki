@@ -19,11 +19,11 @@ Train
 
 18-Apr-2019-19-18 - 4 - Melissa(DONE)
 
-18-Apr-2019-19-19 - 101 - Melissa
+18-Apr-2019-19-19 - 101 - Melissa(DONE)
 
-18-Apr-2019-19-21 - 74 - Melissa
+18-Apr-2019-19-21 - 74 - Melissa(DONE)
 
-18-Apr-2019-19-23 - 8 - Melissa
+18-Apr-2019-19-23 - 8 - Melissa(DONE)
 
 18-Apr-2019-19-29 - 31 - Jazreel
 
