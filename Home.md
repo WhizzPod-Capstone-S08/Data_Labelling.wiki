@@ -25,17 +25,17 @@ Train
 
 18-Apr-2019-19-23 - 8 - Melissa(DONE)
 
-18-Apr-2019-19-29 - 31 - Jazreel
+18-Apr-2019-19-29 - 31 - Jazreel(DONE)
 
-18-Apr-2019-20-35 -70 - Jazreel
+18-Apr-2019-20-35 -70 - Jazreel(DONE)
 
-18-Apr-2019-23-02 - 155 - Jazreel
+18-Apr-2019-23-02 - 155 - Jazreel(DONE)
 
-18-Apr-2019-23-06 - 116 - Jazreel
+18-Apr-2019-23-06 - 116 - Jazreel(DONE)
 
-22-Apr-2019-18-28 - 206 - Jazreel
+22-Apr-2019-18-28 - 206 - Jazreel(DONE)
 
-22-Apr-2019-18-32 - 123 - Jazreel
+22-Apr-2019-18-32 - 123 - Jazreel(DONE)
 
 22-Apr-2019-18-34 - 210 - Ryan (Done)
 
