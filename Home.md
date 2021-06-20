@@ -3,6 +3,8 @@ This repo is to label data for the object detection model
 Installation and quickstart:
 refer to https://github.com/pranjalAI/labelImg
 
+For images with no instances, please either create an empty .txt file for that file or take note of the file names
+
 Data_link: refer to the tele group
 
 Train
